@@ -1,0 +1,51 @@
+master  ansible_host=10.10.174.76       ansible_user=ansible-user       ansible_python_interpreter=/usr/bin/python3
+node1   ansible_host=10.10.174.201      ansible_user=ansible-user       ansible_python_interpreter=/usr/bin/python3
+node2   ansible_host=10.10.174.202      ansible_user=ansible-user       ansible_python_interpreter=/usr/bin/python3
+node3   ansible_host=10.10.174.203      ansible_user=ansible-user       ansible_python_interpreter=/usr/bin/python3
+
+[servers]
+10.10.174.76
+10.10.174.201
+10.10.174.202
+10.10.174.203
+
+[proxysrv]
+10.10.174.76
+10.10.174.203
+
+[ansible_automation]
+10.10.174.76
+10.10.174.203
+
+
+[clustersrv]
+10.10.174.201
+10.10.174.202
+
+[devsrv]
+10.10.174.76
+10.10.174.203
+
+[prod]
+10.10.174.201
+10.10.174.202
+
+[servers:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_user=ansible-user
+
+[proxysrv:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_user=ansible-user
+
+[clustersrv:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_user=ansible-user
+
+[devsrv:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_user=ansible-user
+
+[prod:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_user=ansible-user
