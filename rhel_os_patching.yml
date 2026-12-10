@@ -1,0 +1,7 @@
+- name: Playbook for checking all package updates.
+  hosts: servers
+  become: true
+  tasks:
+    - name: Checking all available updates.
+      command: "dnf updateinfo summary"
+    
